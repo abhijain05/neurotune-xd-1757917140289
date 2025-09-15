@@ -1,0 +1,104 @@
+{
+  "customers": [
+    {
+      "customerId": "CUST-10001",
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@example.com",
+      "phone": "555-123-4567",
+      "address": "123 Main St, Anytown, USA",
+      "creationDate": "2023-01-15",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10002",
+      "firstName": "Alice",
+      "lastName": "Johnson",
+      "email": "alice.johnson@example.com",
+      "phone": "555-987-6543",
+      "address": "456 Oak Ave, Anytown, USA",
+      "creationDate": "2023-02-20",
+      "status": "Inactive"
+    },
+    {
+      "customerId": "CUST-10003",
+      "firstName": "Bob",
+      "lastName": "Williams",
+      "email": "bob.williams@example.com",
+      "phone": "555-246-8013",
+      "address": "789 Pine Ln, Anytown, USA",
+      "creationDate": "2023-03-25",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10004",
+      "firstName": "Emily",
+      "lastName": "Brown",
+      "email": "emily.brown@example.com",
+      "phone": "555-135-7924",
+      "address": "101 Elm Rd, Anytown, USA",
+      "creationDate": "2023-04-30",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10005",
+      "firstName": "David",
+      "lastName": "Jones",
+      "email": "david.jones@example.com",
+      "phone": "555-864-2097",
+      "address": "222 Maple Dr, Anytown, USA",
+      "creationDate": "2023-05-05",
+      "status": "Inactive"
+    },
+    {
+      "customerId": "CUST-10006",
+      "firstName": "Olivia",
+      "lastName": "Davis",
+      "email": "olivia.davis@example.com",
+      "phone": "555-753-1986",
+      "address": "333 Cherry Ct, Anytown, USA",
+      "creationDate": "2023-06-10",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10007",
+      "firstName": "Liam",
+      "lastName": "Miller",
+      "email": "liam.miller@example.com",
+      "phone": "555-642-0875",
+      "address": "444 Walnut Way, Anytown, USA",
+      "creationDate": "2023-07-15",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10008",
+      "firstName": "Sophia",
+      "lastName": "Wilson",
+      "email": "sophia.wilson@example.com",
+      "phone": "555-531-9764",
+      "address": "555 Birch Bend, Anytown, USA",
+      "creationDate": "2023-08-20",
+      "status": "Inactive"
+    },
+    {
+      "customerId": "CUST-10009",
+      "firstName": "Noah",
+      "lastName": "Moore",
+      "email": "noah.moore@example.com",
+      "phone": "555-420-8653",
+      "address": "666 Cedar Cir, Anytown, USA",
+      "creationDate": "2023-09-25",
+      "status": "Active"
+    },
+    {
+      "customerId": "CUST-10010",
+      "firstName": "Ava",
+      "lastName": "Taylor",
+      "email": "ava.taylor@example.com",
+      "phone": "555-319-7542",
+      "address": "777 Spruce St, Anytown, USA",
+      "creationDate": "2023-10-30",
+      "status": "Active"
+    }
+  ]
+}

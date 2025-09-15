@@ -1,46 +1,80 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<mvc:View xmlns:mvc="sap.ui.core.mvc"
+<mvc:View
+  controllerName="converted.productsetupwizardview.controller.ProductSetupWizardView"
+  xmlns:mvc="sap.ui.core.mvc"
   xmlns="sap.m"
   xmlns:layout="sap.ui.layout"
   xmlns:form="sap.ui.layout.form"
   xmlns:core="sap.ui.core"
-  xmlns:richtexteditor="sap.ui.richtexteditor"
-  xmlns:viz="sap.viz.ui5"
-  controllerName="preview.app.controller.ProductSetupWizardView"
-  displayBlock="true">
-  <Page title="ProductSetupWizardView" enableScrolling="true">
+  displayBlock="true"
+          xmlns:commons="sap.ui.commons">
+  <Page title="Product Setup Wizard" enableScrolling="true">
     <content>
-      <Title id="title_vyws13f4" text="Product Setup Wizard"/>
-      <IconTabBar id="tabStrip" width="100%" expandable="false">
+      <Title id="productSetupWizardTitle" text="Product Setup Wizard"/>
+
+      <IconTabBar id="tabStrip" width="100%" expandable="false" selectedKey="tab0">
         <items>
-          <IconTabFilter id="tabFilter_qt5db5bww" text="Basic Info" key="tab0" icon="sap-icon://document">
+          <!-- Basic Info Tab -->
+          <IconTabFilter id="tabBasicInfo" text="Basic Info" key="tab0" icon="sap-icon://product">
             <content>
-              <Text id="element_gyn6mhvw"/>
+              <form:SimpleForm id="formBasicInfo"
+                               layout="ResponsiveGridLayout"
+                               editable="true">
+                <form:content>
+                  <Label id="productNameLabel" text="Product Name"/>
+                  <Input id="productNameInput" value="{/productName}" placeholder="Enter product name"/>
+
+                  <Label id="categoryLabel" text="Category"/>
+                  <Select id="categorySelect" selectedKey="{/productCategory}">
+                    <core:Item key="Electronics" text="Electronics"/>
+                    <core:Item key="Clothing" text="Clothing"/>
+                    <core:Item key="HomeGoods" text="Home Goods"/>
+                  </Select>
+                </form:content>
+              </form:SimpleForm>
             </content>
           </IconTabFilter>
-          <IconTabFilter id="tabFilter_gi9azg1pq" text="Pricing" key="tab1" icon="sap-icon://document">
+
+          <!-- Pricing Tab -->
+          <IconTabFilter id="tabPricing" text="Pricing" key="tab1" icon="sap-icon://money">
             <content>
-              <Text id="element_n9qxhpdc"/>
+              <form:SimpleForm id="formPricing"
+                               layout="ResponsiveGridLayout"
+                               editable="true">
+                <form:content>
+                  <Label id="priceLabel" text="Price"/>
+                  <Input id="priceInput" value="{/price}" type="Number" placeholder="Enter price"/>
+
+                  <Label id="discountsLabel" text="Discounts"/>
+                  <Input id="discountsInput" value="{/discounts}" placeholder="Enter discounts"/>
+                </form:content>
+              </form:SimpleForm>
             </content>
           </IconTabFilter>
-          <IconTabFilter id="tabFilter_rmsjxltfm" text="Images" key="tab2" icon="sap-icon://document">
+
+          <!-- Images Tab -->
+          <IconTabFilter id="tabImages" text="Images" key="tab2" icon="sap-icon://camera">
             <content>
-              <Text id="element_t9plktkd"/>
+              <Text text="Image Upload (Implementation Required)"/>
             </content>
           </IconTabFilter>
-          <IconTabFilter id="tabFilter_9l4kqtkuh" text="Specifications" key="tab3" icon="sap-icon://document">
+
+          <!-- Specifications Tab -->
+          <IconTabFilter id="tabSpecifications" text="Specifications" key="tab3" icon="sap-icon://list">
             <content>
-              <Text id="element_y3ljhu3d"/>
+              <Text text="Specifications (Implementation Required)"/>
             </content>
           </IconTabFilter>
-          <IconTabFilter id="tabFilter_bbtdp30vd" text="Preview &amp; Publish" key="tab4" icon="sap-icon://document">
+
+          <!-- Preview & Publish Tab -->
+          <IconTabFilter id="tabPreviewPublish" text="Preview &amp; Publish" key="tab4" icon="sap-icon://action">
             <content>
-              <Text id="element_mzkb9wvz"/>
+              <Text text="Preview and Publish Area (Implementation Required)"/>
+              <Button id="publishButton" text="Publish" press="onPublish"/>
             </content>
           </IconTabFilter>
         </items>
       </IconTabBar>
-      <MessagePopover id="messageArea"/>
+      <MessagePopover id="messageArea" />
     </content>
   </Page>
 </mvc:View>

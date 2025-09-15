@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "productId": "PROD-2023-0001",
+      "productName": "Laptop X100",
+      "description": "High-performance laptop with 16GB RAM and 512GB SSD.",
+      "category": "Electronics",
+      "price": 1299.99,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/laptop.jpg"
+    },
+    {
+      "productId": "PROD-2023-0002",
+      "productName": "Cotton T-Shirt",
+      "description": "Comfortable cotton t-shirt in various colors.",
+      "category": "Clothing",
+      "price": 19.99,
+      "inventoryStatus": "Low Stock",
+      "imageUrl": "https://example.com/images/tshirt.jpg"
+    },
+    {
+      "productId": "PROD-2023-0003",
+      "productName": "Wooden Coffee Table",
+      "description": "Elegant wooden coffee table for your living room.",
+      "category": "HomeGoods",
+      "price": 249,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/coffeetable.jpg"
+    },
+    {
+      "productId": "PROD-2023-0004",
+      "productName": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse for comfortable use.",
+      "category": "Electronics",
+      "price": 29.99,
+      "inventoryStatus": "Out of Stock",
+      "imageUrl": "https://example.com/images/mouse.jpg"
+    },
+    {
+      "productId": "PROD-2023-0005",
+      "productName": "Denim Jeans",
+      "description": "Classic denim jeans for everyday wear.",
+      "category": "Clothing",
+      "price": 49.99,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/jeans.jpg"
+    },
+    {
+      "productId": "PROD-2023-0006",
+      "productName": "Ceramic Dinnerware Set",
+      "description": "Elegant ceramic dinnerware set for six people.",
+      "category": "HomeGoods",
+      "price": 149,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/dinnerware.jpg"
+    },
+    {
+      "productId": "PROD-2023-0007",
+      "productName": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker with excellent sound quality.",
+      "category": "Electronics",
+      "price": 79.99,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/speaker.jpg"
+    },
+    {
+      "productId": "PROD-2023-0008",
+      "productName": "Leather Jacket",
+      "description": "Stylish leather jacket for a trendy look.",
+      "category": "Clothing",
+      "price": 199,
+      "inventoryStatus": "Low Stock",
+      "imageUrl": "https://example.com/images/jacket.jpg"
+    },
+    {
+      "productId": "PROD-2023-0009",
+      "productName": "Bedding Set",
+      "description": "Comfortable bedding set for a good night's sleep.",
+      "category": "HomeGoods",
+      "price": 99,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/bedding.jpg"
+    },
+    {
+      "productId": "PROD-2023-0010",
+      "productName": "Smartwatch",
+      "description": "Feature-rich smartwatch with fitness tracking and notifications.",
+      "category": "Electronics",
+      "price": 299.99,
+      "inventoryStatus": "In Stock",
+      "imageUrl": "https://example.com/images/smartwatch.jpg"
+    }
+  ]
+}

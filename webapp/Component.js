@@ -4,6 +4,11 @@ sap.ui.define([
 ], function (UIComponent, Device) {
   "use strict";
 
+  /**
+   * @name converted.productsetupwizardview.Component
+   * @class The component for the Product Setup Wizard application.
+   * @extends sap.ui.core.UIComponent
+   */
   return UIComponent.extend("converted.productsetupwizardview.Component", {
     metadata: {
       manifest: "json"
@@ -17,7 +22,7 @@ sap.ui.define([
       UIComponent.prototype.init.apply(this, arguments);
 
       // Set device model
-      this.setModel(new sap.ui.model.json.JSONModel(sap.ui.Device), "device");
+      this.setModel(new sap.ui.model.json.JSONModel(Device), "device");
 
       // Initialize the router for navigation
       this.getRouter().initialize();
