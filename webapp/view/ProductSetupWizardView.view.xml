@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mvc:View xmlns:mvc="sap.ui.core.mvc"
+  xmlns="sap.m"
+  xmlns:layout="sap.ui.layout"
+  xmlns:form="sap.ui.layout.form"
+  xmlns:core="sap.ui.core"
+  xmlns:richtexteditor="sap.ui.richtexteditor"
+  xmlns:viz="sap.viz.ui5"
+  controllerName="preview.app.controller.ProductSetupWizardView"
+  displayBlock="true">
+  <Page title="ProductSetupWizardView" enableScrolling="true">
+    <content>
+      <Title id="title_vyws13f4" text="Product Setup Wizard"/>
+      <IconTabBar id="tabStrip" width="100%" expandable="false">
+        <items>
+          <IconTabFilter id="tabFilter_qt5db5bww" text="Basic Info" key="tab0" icon="sap-icon://document">
+            <content>
+              <Text id="element_gyn6mhvw"/>
+            </content>
+          </IconTabFilter>
+          <IconTabFilter id="tabFilter_gi9azg1pq" text="Pricing" key="tab1" icon="sap-icon://document">
+            <content>
+              <Text id="element_n9qxhpdc"/>
+            </content>
+          </IconTabFilter>
+          <IconTabFilter id="tabFilter_rmsjxltfm" text="Images" key="tab2" icon="sap-icon://document">
+            <content>
+              <Text id="element_t9plktkd"/>
+            </content>
+          </IconTabFilter>
+          <IconTabFilter id="tabFilter_9l4kqtkuh" text="Specifications" key="tab3" icon="sap-icon://document">
+            <content>
+              <Text id="element_y3ljhu3d"/>
+            </content>
+          </IconTabFilter>
+          <IconTabFilter id="tabFilter_bbtdp30vd" text="Preview &amp; Publish" key="tab4" icon="sap-icon://document">
+            <content>
+              <Text id="element_mzkb9wvz"/>
+            </content>
+          </IconTabFilter>
+        </items>
+      </IconTabBar>
+      <MessagePopover id="messageArea"/>
+    </content>
+  </Page>
+</mvc:View>

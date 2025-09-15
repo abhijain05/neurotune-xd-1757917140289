@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebDynpro xmlns="http://www.sap.com/wd/webdynpro">
+  <View name="ProductSetupWizard">
+    <Title>Product Setup Wizard</Title>
+    <TabStrip id="tabStrip">
+      <Tab id="tabBasicInfo" text="Basic Info">
+        <FormContainer id="formBasicInfo">
+          <FormElement id="formElementName">
+            <Label text="Product Name" />
+            <InputField id="inputFieldName" value="{/productName}" />
+          </FormElement>
+          <FormElement id="formElementCategory">
+            <Label text="Category" />
+            <DropDownByKey id="dropDownCategory" key="{/productCategory}" text="{/productCategoryText}" />
+          </FormElement>
+        </FormContainer>
+      </Tab>
+      <Tab id="tabPricing" text="Pricing">
+        <FormContainer id="formPricing">
+          <FormElement id="formElementPrice">
+            <Label text="Price" />
+            <InputField id="inputFieldPrice" value="{/price}" />
+          </FormElement>
+          <FormElement id="formElementDiscounts">
+            <Label text="Discounts" />
+            <InputField id="inputFieldDiscounts" value="{/discounts}" />
+          </FormElement>
+        </FormContainer>
+      </Tab>
+      <Tab id="tabImages" text="Images">
+        <!--  WebDynpro doesn't have a direct image upload component.  This would require custom coding -->
+        <TextView text="Image Upload (Implementation Required)" /> 
+      </Tab>
+      <Tab id="tabSpecifications" text="Specifications">
+        <!--  WebDynpro lacks a direct key-value pair component.  This would need custom development  -->
+        <TextView text="Specifications (Implementation Required)" />
+      </Tab>
+      <Tab id="tabPreviewPublish" text="Preview &amp; Publish">
+        <TextView text="Preview and Publish Area (Implementation Required)" />
+        <Button id="buttonPublish" text="Publish" />
+      </Tab>
+    </TabStrip>
+    <MessageArea id="messageArea"/>
+  </View>
+  <Controller name="ProductSetupWizardController">
+    <method name="handleNext">
+      <!--Implementation to move to the next tab-->
+    </method>
+    <method name="handlePrevious">
+      <!--Implementation to move to the previous tab-->
+    </method>
+    <method name="handlePublish">
+      <!--Implementation to handle publish action-->
+    </method>
+    <method name="onInit">
+      <!--Initialization logic-->
+      <![CDATA[
+        // Sample data (includeTestData option)
+        wdContext.nodeProduct.bind( wdContext.createProduct( ) );
+        wdContext.nodeProduct.currentProduct.setProductName( "Sample Product" );
+        wdContext.nodeProduct.currentProduct.setProductCategory( "Electronics" );
+        wdContext.nodeProduct.currentProduct.setPrice( 100.00 );
+        wdContext.nodeProduct.currentProduct.setDiscounts( "10%" );
+      ]]>
+    </method>
+  </Controller>
+</WebDynpro>
